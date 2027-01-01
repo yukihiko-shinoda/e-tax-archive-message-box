@@ -8,3 +8,14 @@ dependencies = [
   "seleniumlibraries",
   "pyyaml",
 ]
+
+[tool.pyvelocity]
+# Ignore the checks about publishing a package, since this project isn't published to PyPI.
+filter = [
+  "badges",
+  "classifiers",
+  "keywords",
+  "readme",
+  "typed",
+  "zip-safe-false",
+]
